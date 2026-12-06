@@ -467,18 +467,16 @@ body {
   object-fit: contain;          /* foto utuh, tidak dipotong */
 }
 
-/* 10. Slide tanpa frame (untuk stiker / foto PNG transparan) */
-.slide.tanpa-frame {
-  background: none;
-  border: none;
-  box-shadow: none;
-  padding: 0;
+/* 10. Slide tanpa frame */
+.carousel .slide.tanpa-frame {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
 }
-
-.slide.tanpa-frame img {
-  background: none;             /* hilangkan garis-garis abu-abu */
+.carousel .slide.tanpa-frame img {
+  background: none !important;
 }
-
 /* 11. Carousel: foto di tengah membesar, yang lain mengecil */
 .carousel .slide {
   transform: scale(0.85);
